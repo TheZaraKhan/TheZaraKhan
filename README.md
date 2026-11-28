@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./banner.png" alt="Zara Khan | AI Research & Web Development" width="100%">
+  <img src="https://chatgpt.com/s/m_6b0a654b1ae481919402b955743b91da" alt="Zara Khan | AI Research & Web Development" width="100%">
 </p>
 
 <h1 align="center">Hi, I'm Zara Khan</h1>
